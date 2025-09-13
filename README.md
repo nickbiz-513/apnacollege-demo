@@ -1,3 +1,3 @@
 # apnacollege-demo
 <br>
-Author - Nick
+Author - Nick (Apna college)
